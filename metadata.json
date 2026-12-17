@@ -1,0 +1,6 @@
+{
+  "name": "Zenith BizManager - Operations, Payroll & Multi-Party Media ERP",
+  "description": "Comprehensive business management system featuring attendance-based salary calculation with Indian Professional Tax (PT) rules, GST invoice generator with custom letterhead and print/PDF support, and a hierarchical Party ➔ Site ➔ Media multi-party inventory and stock tracking ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
